@@ -20,8 +20,8 @@ export default function Footer() {
 							<p className="extra-paragraph-margin site-footer__paragraph"><span className="bold-font">Email: </span> <a className="anchor-link-alt" href="mailto:catherine@crcounselling.com">catherine@crcounselling.com</a></p>
 							<SocialIcons listClass="site-footer__social-icons" />
 							<ul className="inline-list">
-								<li><Link href="/privacy-policy"><a href="/privacy-policy">Privacy Policy</a></Link></li>
-								<li><Link href="/cookies-policy"><a href="/cookies-policy">Cookies Policy</a></Link></li>
+								<li><Link href="/privacy-policy">Privacy Policy</Link></li>
+																<li><Link href="/cookies-policy">Cookies Policy</Link></li>
 							</ul>
 						</div>
 

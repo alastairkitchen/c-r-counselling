@@ -7,9 +7,8 @@ export default function HeroBanner({ content }) {
 			<Image
 				src="/images/desktop-hero.png"
 				alt="Catherine sat in her counselling room smiling"
-				layout='fill'
-				objectFit='cover'
-				objectPosition='76% center'
+				fill
+				style={{ objectFit: 'cover', objectPosition: '76% center' }}
 			/>
 		</div>
 	)

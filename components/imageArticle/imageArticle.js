@@ -12,8 +12,8 @@ export default function ImageArticle({ flip, title, subHeader, content, image })
 							<Image
 								src={image}
 								alt='Catherine Profile Shot'
-								layout='fill'
-								objectFit='cover'
+								fill
+								style={{ objectFit: 'cover' }}
 							/>
 						</div>
 					)}

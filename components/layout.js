@@ -59,7 +59,7 @@ export default function Layout({ children, aboutMeRef, counsellingRef, appointme
 				{/* Fonts --------------------------------------------------------------- */}
 				<link rel="preconnect"
 					href="https://fonts.gstatic.com"
-					crossOrigin />
+					crossOrigin="anonymous" />
 				<link rel="preload"
 					as="style"
 					href="//fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" />

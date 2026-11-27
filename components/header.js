@@ -66,9 +66,7 @@ export const Header = React.forwardRef(({ aboutMeRef, counsellingRef, appointmen
 					<div className="site-header__wrapper">
 						<div className="site-header__inner container-small">
 							<Link href="/">
-								<a href="/">
-									<Crclogo title="Catherine Robertson Counselling Logo" className="site-header__logo" />
-								</a>
+								<Crclogo title="Catherine Robertson Counselling Logo" className="site-header__logo" />
 							</Link>
 							<nav>
 								<ul className="site-header__nav" id="site-header-navigation">

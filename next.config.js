@@ -1,8 +1,16 @@
 // next.config.js
-const withTM = require('next-transpile-modules')(['@glidejs/glide']); // pass the modules you would like to see transpiled
-
-module.exports = withTM({
-	webpack: (config, options) => {
+/** @type {import('next').NextConfig} */
+module.exports = {
+	transpilePackages: ['@glidejs/glide'],
+	turbopack: {
+		rules: {
+			'*.svg': {
+				loaders: ['@svgr/webpack'],
+				as: '*.js',
+			},
+		},
+	},
+	webpack: (config) => {
 		config.module.rules.push({
 			test: /\.svg$/,
 			use: ['@svgr/webpack']
@@ -10,4 +18,4 @@ module.exports = withTM({
 
 		return config
 	}
-});
+};

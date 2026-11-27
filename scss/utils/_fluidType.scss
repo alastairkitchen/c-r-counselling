@@ -20,7 +20,10 @@
 
   // divide lint error - font-size: calc(#{$min-font-size} + #{(($max-font-size / ($max-font-size * 0 + 1)) - ($min-font-size / ($min-font-size * 0 + 1)))} * ( (100vw - #{$lower-range}) / #{(($upper-range / ($upper-range * 0 + 1)) - ($lower-range / ($lower-range * 0 + 1)))}));
   
-  font-size: calc(#{$min-font-size} + #{( (math.div($max-font-size ,($max-font-size * 0 + 1)) ) - (math.div($min-font-size,($min-font-size * 0 + 1)) ))} * math.div(( (100vw - #{$lower-range}) , #{((math.div($upper-range,($upper-range * 0 + 1)) ) - (math.div($lower-range,($lower-range * 0 + 1))))} ))  );
+  $font-diff: math.div($max-font-size, $max-font-size * 0 + 1) - math.div($min-font-size, $min-font-size * 0 + 1);
+  $range-diff: math.div($upper-range, $upper-range * 0 + 1) - math.div($lower-range, $lower-range * 0 + 1);
+
+  font-size: calc(#{$min-font-size} + #{$font-diff} * ((100vw - #{$lower-range}) / #{$range-diff}));
   
   @media screen and (max-width: $lower-range) {
     font-size: $min-font-size;
